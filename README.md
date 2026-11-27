@@ -7,15 +7,18 @@
 **Everyone else** needs this version of the CR6Community display firmware, to use their stock Creality CR6 TFT display with the Marlin 2.1.x software developed under Marlin Pull Request (PR)#19588.
 
 
-## What Problem(s) Does This Firmware Solve?
+## Background
 
 In 2021, the CR6 community submitted PR#19588 to merge the cleaned-up CF6.1 UI and extended functionality upstream. The pull request stalled as Marlin evolved from 2.0.8.x to 2.1.x, a major update that fundamentally rewrote the extui API. Consequently, the original CF6.1 handlers and UI fell out of sync and were excluded from the Marlin 2.1.x branch.
 
-In fall 2026, the Marlin core team (led by Thinkyhead) revived PR#19588. They have rewritten the extui, dgus, and Creality handlers to comply with the current API while preserving the established CF6.1 DWIN_SET interface. On 26 November 2026, the Marlin3D team merged that PR with upstream Marlin, at release 2.1.3.
+In fall 2026, the Marlin core team (led by Thinkyhead) revived the original PR as PR#19588. They rewrote the extui, dgus, and creality handlers to comply with the Marlin extui API, while preserving compatibility with the established CF6.1 DWIN_SET interface. 
+On 26 November 2026, the Marlin3D team merged PR#19958 with upstream Marlin, as one of the improvements made at release 2.1.3.
 
 ## Downloads
 
 The display firmware is available from the Source.zip file attached to the Latest Release on this site.
+A copy of the most recent release is also pushed to the original CR6Community/CR-6-touchscreen repository, which is where the comments in the Marlin Configuration.h file points users for the download.
+
 This one version works on all CR6 stock displays, regardless of the printer motherboard.
 
 ## Installing This Firmware to your Touchscreen
